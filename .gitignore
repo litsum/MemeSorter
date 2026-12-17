@@ -1,0 +1,13 @@
+.venv/
+.build/
+__pycache__/
+*.pyc
+分类结果*/
+*.log
+memes/
+界面预览.png
+models/*.tmp.npz
+.env
+.env.*
+.idea/
+.vscode/
